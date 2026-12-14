@@ -13,7 +13,7 @@
   <a href="https://github.com/gf-labs/gfl-marketplace/actions/workflows/validate.yml"><img src="https://github.com/gf-labs/gfl-marketplace/actions/workflows/validate.yml/badge.svg" alt="validate"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-21A64A?style=flat-square" alt="license"></a>
   <img src="https://img.shields.io/badge/Claude_Code-marketplace-d97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code marketplace">
-  <img src="https://img.shields.io/badge/plugins-2-6366f1?style=flat-square" alt="plugins">
+  <img src="https://img.shields.io/badge/plugins-3-6366f1?style=flat-square" alt="plugins">
 </p>
 
 <p align="center">Built by <a href="https://github.com/berniegreen">Bernie Green</a> · <a href="https://github.com/gf-labs">Greenfield Labs</a></p>
@@ -49,6 +49,7 @@ flowchart TD
 |--------|---------|--------------|
 | **[`ramp`](https://github.com/gf-labs/ramp)** | `/plugin install ramp@gfl-marketplace` | Adaptive, repo-grounded learning mode — knowledge graphs, spaced repetition, and a passive skill observer. Built for onboarding engineers to Claude Code and your codebase. |
 | **[`tools`](https://github.com/gf-labs/claude-toolbox)** | `/plugin install tools@gfl-marketplace` | Session lifecycle management — orient, checkpoint, close out, and archive. Keeps context clean and the thread unbroken across sessions. (Repo: `claude-toolbox`.) |
+| **[`akii-seo-ai-search-optimizer`](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer)** | `/plugin install akii-seo-ai-search-optimizer@gfl-marketplace` | MIT-licensed SEO tools for audits, keyword clustering, content planning, schema markup, and AI search visibility. Requires Claude Code, whose terms and costs apply. See the upstream privacy policy for telemetry and the opt-out. |
 
 ---
 
