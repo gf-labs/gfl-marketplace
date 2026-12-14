@@ -23,6 +23,21 @@
       },
       "category": "productivity",
       "author": { "name": "Bernie Green" }
+    },
+    {
+      "name": "akii-seo-ai-search-optimizer",
+      "description": "MIT-licensed tools for site audits, keyword clustering, content planning, schema markup, and AI search visibility analysis in Claude Code.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer.git",
+        "ref": "v3.0.4",
+        "sha": "1b58d4f1cd9795460d896c2e57666dd4bbf2a5e8"
+      },
+      "category": "productivity",
+      "author": {
+        "name": "Akii",
+        "url": "https://akii.com"
+      }
     }
   ]
 }
